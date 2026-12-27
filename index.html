@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eldhose P Byju — Web Developer &amp; EV Technician</title>
+  <meta
+    name="description"
+    content="Portfolio of Eldhose P Byju — Plus Two VHSE Web Developer student and NSQF EV Technician learner skilled in HTML, CSS, JavaScript, PHP, MySQL, and electric scooter repair."
+  />
+  <meta property="og:title" content="Eldhose P Byju — Web Developer &amp; EV Technician" />
+  <meta
+    property="og:description"
+    content="Plus Two VHSE Web Developer student and NSQF EV Technician learner skilled in HTML, CSS, JavaScript, PHP, MySQL, and electric scooter repair."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f4d3f'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23faf9f6' font-family='Georgia,serif' font-size='34'%3EE%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Editorial Fonts: Fraunces (display serif), Inter (body), JetBrains Mono (metadata), Noto Sans Malayalam (Malayalam toggle) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Malayalam:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span class="brand-name">Eldhose P Byju</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-divider" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" id="lang-ml" data-lang="ml" aria-pressed="false">മല</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="mobile-nav-inner" aria-label="Mobile navigation">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">
+            VHSE Plus Two Student · Web Developer · EV Technician
+          </p>
+
+          <h1 class="hero-title">
+            Eldhose P Byju
+            <span class="hero-subtitle" data-i18n="hero_subtitle">
+              Building for the web. Servicing the road ahead.
+            </span>
+          </h1>
+
+          <p class="hero-intro" data-i18n="hero_intro">
+            I am a Plus Two VHSE Web Developer student and NSQF EV Technician learner from Kerala. I build clean, functional websites using HTML, CSS, JavaScript, PHP, and MySQL — and work hands-on repairing electric scooters.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" id="hero-contact-btn" data-i18n="hero_cta_primary">
+              Get in touch
+            </a>
+            <a href="#skills" class="btn btn-ghost" id="hero-skills-btn">
+              <span data-i18n="hero_cta_secondary">Explore skills</span>
+              <span aria-hidden="true" class="btn-arrow">↓</span>
+            </a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="fact-item">
+              <dt data-i18n="fact_focus_label">Focus</dt>
+              <dd data-i18n="fact_focus_val">Web Dev &amp; EV Tech</dd>
+            </div>
+            <div class="fact-item">
+              <dt data-i18n="fact_tracks_label">Tracks</dt>
+              <dd>VHSE · NSQF</dd>
+            </div>
+            <div class="fact-item">
+              <dt data-i18n="fact_languages_label">Languages</dt>
+              <dd data-i18n="fact_languages_val">English · Malayalam</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <div class="media-frame">
+            <img
+              src="assets/hero-workspace.jpg"
+              alt="Minimalist sunlit workspace with a laptop showing code beside a copper electric scooter motor component and digital multimeter"
+              width="1200"
+              height="900"
+              class="editorial-img"
+            />
+          </div>
+          <figcaption class="media-caption">
+            <span class="mono-label">01 /</span>
+            <span data-i18n="hero_caption">Web development fundamentals paired with hands-on EV diagnostics.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <span class="section-kicker" data-i18n="about_kicker">About</span>
+        </div>
+
+        <div class="about-grid reveal">
+          <h2 class="about-lead" data-i18n="about_lead">
+            Comfortable both behind a code editor and beside a scooter workbench.
+          </h2>
+
+          <div class="about-body">
+            <p data-i18n="about_p1">
+              I completed my SSLC and am currently pursuing Plus Two in VHSE with a specialization in Web Development. Alongside my academic track, I study as an EV Technician under the National Skills Qualifications Framework (NSQF).
+            </p>
+            <p data-i18n="about_p2">
+              This mix of software and practical electrical work shapes how I approach problems: step by step, testing thoroughly, and focusing on solutions that actually work in daily life. I communicate clearly in both English and Malayalam and am eager to learn through real-world projects, internships, and workshop collaborations.
+            </p>
+
+            <!-- Easily add your city, school name, or links right here later -->
+            <div class="about-meta-row">
+              <div>
+                <span class="mono-label" data-i18n="meta_availability_label">Status</span>
+                <p data-i18n="meta_availability_val">Open to internships, freelance starter projects &amp; EV workshop learning</p>
+              </div>
+              <div>
+                <span class="mono-label" data-i18n="meta_base_label">Languages</span>
+                <p data-i18n="meta_base_val">English &amp; Malayalam (Bilingual)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <span class="section-kicker" data-i18n="skills_kicker">Skills &amp; Craft</span>
+        </div>
+
+        <div class="section-intro-row reveal">
+          <h2 class="section-title" data-i18n="skills_title">Two practical disciplines.</h2>
+          <p class="section-desc" data-i18n="skills_desc">
+            From structuring responsive pages and database-backed forms to diagnosing and repairing electric scooters.
+          </p>
+        </div>
+
+        <div class="skills-columns reveal">
+          <!-- Web Development Pillar -->
+          <article class="skill-pillar">
+            <header class="pillar-header">
+              <span class="mono-label">A</span>
+              <h3 class="pillar-title" data-i18n="skill_web_title">Web Development</h3>
+              <p class="pillar-sub" data-i18n="skill_web_sub">VHSE Course Curriculum</p>
+            </header>
+
+            <ul class="skill-list">
+              <li class="skill-row">
+                <span class="skill-name">HTML5</span>
+                <span class="skill-detail" data-i18n="skill_html">Semantic structure &amp; accessible page layouts</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">CSS3</span>
+                <span class="skill-detail" data-i18n="skill_css">Responsive styling, flexbox, grid &amp; clean typography</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-detail" data-i18n="skill_js">Interactive UI logic, validation &amp; DOM scripting</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">PHP</span>
+                <span class="skill-detail" data-i18n="skill_php">Server-side form handling &amp; dynamic web pages</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-detail" data-i18n="skill_mysql">Relational databases, tables &amp; CRUD queries</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- EV Technology Pillar -->
+          <article class="skill-pillar">
+            <header class="pillar-header">
+              <span class="mono-label">B</span>
+              <h3 class="pillar-title" data-i18n="skill_ev_title">EV Technology &amp; Repair</h3>
+              <p class="pillar-sub" data-i18n="skill_ev_sub">NSQF Skill Course</p>
+            </header>
+
+            <ul class="skill-list">
+              <li class="skill-row">
+                <span class="skill-name" data-i18n="skill_scooter_name">EV Scooter Repair</span>
+                <span class="skill-detail" data-i18n="skill_scooter_desc">Hands-on troubleshooting, teardown &amp; servicing</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name" data-i18n="skill_diag_name">Electrical Diagnostics</span>
+                <span class="skill-detail" data-i18n="skill_diag_desc">Continuity checks, multimeter testing &amp; wiring faults</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name" data-i18n="skill_battery_name">Battery &amp; Drive Systems</span>
+                <span class="skill-detail" data-i18n="skill_battery_desc">Core inspection of packs, connectors &amp; power flow</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name" data-i18n="skill_maint_name">Preventive Maintenance</span>
+                <span class="skill-detail" data-i18n="skill_maint_desc">Routine safety checks, inspection &amp; component care</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name" data-i18n="skill_safe_name">Workshop Safety</span>
+                <span class="skill-detail" data-i18n="skill_safe_desc">Safe handling procedures for electric mobility systems</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-tinted" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03</span>
+          <span class="section-kicker" data-i18n="edu_kicker">Education &amp; Training</span>
+        </div>
+
+        <div class="section-intro-row reveal">
+          <h2 class="section-title" data-i18n="edu_title">Academic foundation &amp; skill track.</h2>
+          <p class="section-desc" data-i18n="edu_desc">
+            Combining formal higher secondary studies in software with certified vocational training in electric mobility.
+          </p>
+        </div>
+
+        <ol class="timeline reveal">
+          <!-- Tip: Replace the school/institute line below with your school name whenever ready -->
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="status-tag status-current" data-i18n="status_studying">Currently Studying</span>
+              <span class="mono-label">VHSE</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title" data-i18n="edu_1_title">Plus Two — Web Developer</h3>
+              <p class="timeline-org" data-i18n="edu_1_org">Vocational Higher Secondary Education (VHSE)</p>
+              <p class="timeline-desc" data-i18n="edu_1_desc">
+                Core coursework covering web design and development using HTML, CSS, JavaScript, PHP, and MySQL database management.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="status-tag" data-i18n="status_skill">Skill Course</span>
+              <span class="mono-label">NSQF</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title" data-i18n="edu_2_title">EV Technician</h3>
+              <p class="timeline-org" data-i18n="edu_2_org">National Skills Qualifications Framework (NSQF)</p>
+              <p class="timeline-desc" data-i18n="edu_2_desc">
+                Practical vocational training focused on electric scooter systems, fault finding, component inspection, and repair.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="status-tag" data-i18n="status_completed">Completed</span>
+              <span class="mono-label">10th</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title" data-i18n="edu_3_title">SSLC</h3>
+              <p class="timeline-org" data-i18n="edu_3_org">Secondary School Leaving Certificate</p>
+              <p class="timeline-desc" data-i18n="edu_3_desc">
+                Completed secondary school foundation before specializing in vocational web development and EV technology.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Selected Work & Practice Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04</span>
+          <span class="section-kicker" data-i18n="work_kicker">Work &amp; Practice</span>
+        </div>
+
+        <div class="work-top-row reveal">
+          <div>
+            <h2 class="section-title" data-i18n="work_title">What I build &amp; repair.</h2>
+            <p class="section-desc" data-i18n="work_desc">
+              A snapshot of my coursework focus areas, practical workshop experience, and upcoming build concepts. Select any card for details.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter work items">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
+            <button type="button" class="filter-btn" id="filter-web" data-filter="web" aria-pressed="false" data-i18n="filter_web">Web Dev</button>
+            <button type="button" class="filter-btn" id="filter-ev" data-filter="ev" aria-pressed="false" data-i18n="filter_ev">EV Tech</button>
+          </div>
+        </div>
+
+        <div class="work-grid reveal" id="work-grid">
+          <!-- Item 1 -->
+          <article class="work-card" data-category="web">
+            <button type="button" class="work-card-btn" id="project-btn-web" data-project="web-coursework">
+              <div class="work-img-wrap">
+                <img
+                  src="assets/web-showcase.jpg"
+                  alt="Laptop on a warm linen desk showing a clean light-mode web layout"
+                  width="900"
+                  height="600"
+                  class="editorial-img"
+                />
+              </div>
+              <div class="work-card-body">
+                <div class="work-meta">
+                  <span class="mono-label">01 · WEB DEV</span>
+                  <span class="work-status" data-i18n="work_1_status">Ongoing · VHSE</span>
+                </div>
+                <h3 class="work-card-title" data-i18n="work_1_title">Responsive Web &amp; PHP Lab Work</h3>
+                <p class="work-card-summary" data-i18n="work_1_summary">
+                  Multi-page layouts, interactive forms, and database-driven CRUD exercises using HTML, CSS, JavaScript, PHP, and MySQL.
+                </p>
+                <span class="work-link-label" data-i18n="view_details">View details →</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="work-card" data-category="ev">
+            <button type="button" class="work-card-btn" id="project-btn-ev" data-project="ev-repair">
+              <div class="work-img-wrap">
+                <img
+                  src="assets/ev-diagnostics.jpg"
+                  alt="Electric scooter lithium battery pack, multimeter, and precision tools on a clean workbench"
+                  width="900"
+                  height="600"
+                  class="editorial-img"
+                />
+              </div>
+              <div class="work-card-body">
+                <div class="work-meta">
+                  <span class="mono-label">02 · EV TECH</span>
+                  <span class="work-status" data-i18n="work_2_status">Hands-on · NSQF</span>
+                </div>
+                <h3 class="work-card-title" data-i18n="work_2_title">Electric Scooter Servicing &amp; Diagnostics</h3>
+                <p class="work-card-summary" data-i18n="work_2_summary">
+                  Practical fault finding, electrical inspection, connector checks, and scooter repair practiced under NSQF EV Technician training.
+                </p>
+                <span class="work-link-label" data-i18n="view_details">View details →</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="work-card" data-category="web ev">
+            <button type="button" class="work-card-btn" id="project-btn-hybrid" data-project="service-tracker">
+              <div class="work-img-wrap">
+                <img
+                  src="assets/ev-web-tracker.jpg"
+                  alt="Tablet displaying a minimalist service schedule table beside an electric scooter key fob and notebook"
+                  width="900"
+                  height="600"
+                  class="editorial-img"
+                />
+              </div>
+              <div class="work-card-body">
+                <div class="work-meta">
+                  <span class="mono-label">03 · WEB + EV</span>
+                  <span class="work-status" data-i18n="work_3_status">Concept Build</span>
+                </div>
+                <h3 class="work-card-title" data-i18n="work_3_title">EV Service Log Web App</h3>
+                <p class="work-card-summary" data-i18n="work_3_summary">
+                  An idea bringing both skills together: a PHP &amp; MySQL workshop tracker for recording scooter repairs, parts, and customer updates.
+                </p>
+                <span class="work-link-label" data-i18n="view_details">View details →</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">05</span>
+          <span class="section-kicker" data-i18n="contact_kicker">Contact</span>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <h2 class="contact-title" data-i18n="contact_title">Let's connect.</h2>
+            <p class="contact-desc" data-i18n="contact_desc">
+              Available for conversations about web development projects, student internships, or electric scooter repair work. Feel free to call, email, or write in English or Malayalam.
+            </p>
+
+            <div class="direct-contacts">
+              <div class="contact-row">
+                <div>
+                  <span class="mono-label" data-i18n="label_phone">Phone</span>
+                  <a href="tel:+918943467627" class="contact-value" id="phone-link">+91 89434 67627</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-phone-btn"
+                  data-copy="8943467627"
+                  aria-label="Copy phone number"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="mono-label" data-i18n="label_email">Email</span>
+                  <a href="mailto:eldhosepbyju@gmail.com" class="contact-value" id="email-link">eldhosepbyju@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-copy="eldhosepbyju@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="sender-name" data-i18n="form_name">Your name</label>
+              <input type="text" id="sender-name" name="name" placeholder="e.g. Arun Kumar" required />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-email" data-i18n="form_email">Your email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="sender-topic" data-i18n="form_topic">Topic</label>
+              <select id="sender-topic" name="topic">
+                <option value="Web Development Project">Web Development</option>
+                <option value="EV Scooter Repair / Servicing">EV Scooter Repair</option>
+                <option value="Internship / Opportunity">Internship / Collaboration</option>
+                <option value="General Hello">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message" data-i18n="form_message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Write a short note..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn" data-i18n="form_submit">
+              Compose Email
+            </button>
+            <p class="form-note" data-i18n="form_note">
+              Opens your email app with a pre-filled draft to eldhosepbyju@gmail.com.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-name">Eldhose P Byju</p>
+        <p class="footer-sub" data-i18n="footer_sub">© <span id="current-year">2026</span> · Web Developer Student &amp; EV Technician Learner</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+918943467627">+91 89434 67627</a>
+        <a href="mailto:eldhosepbyju@gmail.com">eldhosepbyju@gmail.com</a>
+        <a href="#top" class="back-top" id="back-to-top" data-i18n="back_to_top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">×</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" class="editorial-img" />
+      </div>
+      <div class="modal-body">
+        <p class="mono-label" id="modal-meta"></p>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <ul class="modal-points" id="modal-points"></ul>
+        <div class="modal-tags" id="modal-tags"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
