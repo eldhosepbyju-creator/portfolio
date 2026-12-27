@@ -22,7 +22,8 @@
       fact_tracks_label: "Tracks",
       fact_languages_label: "Languages",
       fact_languages_val: "English · Malayalam",
-      hero_caption: "Web development fundamentals paired with hands-on EV diagnostics.",
+      hero_caption: "Eldhose P Byju · Web Developer & EV Technician",
+      about_caption: "Web development fundamentals paired with hands-on EV diagnostics.",
       about_kicker: "About",
       about_lead: "Comfortable both behind a code editor and beside a scooter workbench.",
       about_p1:
@@ -127,7 +128,8 @@
       fact_tracks_label: "കോഴ്സുകൾ",
       fact_languages_label: "ഭാഷകൾ",
       fact_languages_val: "ഇംഗ്ലീഷ് · മലയാളം",
-      hero_caption: "വെബ് ഡെവലപ്‌മെന്റ് പഠനവും ഇലക്ട്രിക് സ്കൂട്ടർ റിപ്പയർ പരിചയവും.",
+      hero_caption: "എൽദോസ് പി ബൈജു · വെബ് ഡെവലപ്പർ & ഇ.വി ടെക്നീഷ്യൻ",
+      about_caption: "വെബ് ഡെവലപ്‌മെന്റ് പഠനവും ഇലക്ട്രിക് സ്കൂട്ടർ റിപ്പയർ പരിചയവും.",
       about_kicker: "കുറിച്ച്",
       about_lead: "കോഡ് എഡിറ്ററിലും സ്കൂട്ടർ വർക്ക്‌ബെഞ്ചിലും ഒരുപോലെ ശ്രദ്ധയോടെ.",
       about_p1:
